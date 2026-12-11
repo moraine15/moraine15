@@ -1,5 +1,31 @@
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pierce.josse) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/piercejosse) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:piercejosse@gmail.com) 
+<a href="https://piercejosse.my.id/"><img src="assets/hero.svg" width="100%" alt="Pierce Josse Maximilliano Guntoro — I build systems, then try to break them. Bekasi, Indonesia · BINUS University." /></a>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=flat-square&logo=Adobe%20Premiere%20Pro&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat-square&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat-square&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat-square&logo=laravel&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
+<p align="center">
+  <a href="https://piercejosse.my.id/"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/piercejosse"><img src="assets/link-linkedin.svg" height="34" alt="LinkedIn" /></a>
+  <a href="mailto:piercejosse@gmail.com"><img src="assets/link-email.svg" height="34" alt="Email" /></a>
+  <a href="https://instagram.com/pierce.josse"><img src="assets/link-instagram.svg" height="34" alt="Instagram" /></a>
+</p>
+
+I'm Pierce, a student at BINUS University who likes software you can poke at: a database you can partition from your browser tab, a model that has to face real IDX prices, a dashboard that runs on your own machine. Nothing on this page is a third-party widget. Every panel is an SVG drawn by [`scripts/build.py`](scripts/build.py) and refreshed daily by a GitHub Action.
+
+<img src="assets/sec-catalogue.svg" width="100%" alt="01 — Catalogue: things I built" />
+
+<p>
+  <a href="https://github.com/moraine15/break-my-database"><img src="assets/card-break-my-database.svg" width="49.4%" alt="break-my-database — a replicated database that runs in your browser, built to be broken. Raft, a deterministic simulator and a linearizability checker. TypeScript." /></a>
+  <a href="https://github.com/moraine15/stockpredictor"><img src="assets/card-stockpredictor.svg" width="49.4%" alt="stockpredictor — stock price prediction with LSTM networks, real-time data and 12+ technical indicators. Python." /></a>
+  <a href="https://github.com/moraine15/dashboard-saham"><img src="assets/card-dashboard-saham.svg" width="49.4%" alt="dashboard-saham — self-hosted IDX stock analysis and personal finance dashboard. JavaScript." /></a>
+  <a href="https://github.com/moraine15/Twitter-Advanced-Scraper-by-Moraine"><img src="assets/card-twitter-scraper.svg" width="49.4%" alt="twitter-scraper — historical Twitter data with rate-limit handling, pagination and Excel export. Python." /></a>
+  <a href="https://akj-site.vercel.app/"><img src="assets/card-akj.svg" width="49.4%" alt="akj — portfolio site and demo shop for a fictional gaming-peripheral brand. Astro, Clerk, Neon. Live on Vercel." /></a>
+  <a href="https://github.com/moraine15/luxurybrand"><img src="assets/card-luxurybrand.svg" width="49.4%" alt="luxurybrand — responsive five-page website for a fashion brand, hand-written HTML and CSS." /></a>
+</p>
+
+<img src="assets/sec-orbit.svg" width="100%" alt="02 — Orbit: what I work with" />
+
+<img src="assets/orbit.svg" width="100%" alt="Web: TypeScript, JavaScript, React, Next.js, Astro, Tailwind, Node.js, Laravel. ML and data: Python, TensorFlow, PyTorch, scikit-learn, pandas. Tools: Git, Playwright, Figma, MySQL." />
+
+<img src="assets/sec-telemetry.svg" width="100%" alt="03 — Telemetry: pulled from the GitHub API" />
+
+<img src="assets/telemetry.svg" width="100%" alt="Contributions, public repos, stars, followers, weekly activity and languages, refreshed daily." />
+
+<a href="https://piercejosse.my.id/"><img src="assets/footer.svg" width="100%" alt="End of transmission — piercejosse.my.id" /></a>
