@@ -18,7 +18,7 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "assets")
 BG, PANEL, LINE = "#05060a", "#090b11", "#1d2233"
 INK, MUTE, DIM = "#f4f6fb", "#97a1b6", "#586178"
 AMBER, EMBER, PALE = "#f59e0b", "#fb923c", "#fde68a"
-ICE, VIOLET, RED = "#7dd3fc", "#c4b5fd", "#f87171"
+ICE, VIOLET, RED, MINT = "#7dd3fc", "#c4b5fd", "#f87171", "#86efac"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 CALM = "@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
@@ -61,11 +61,13 @@ PROJECTS = [
      ["html5", "css3", "responsive"]),
 ]
 ORBITS = [  # (label, colour, radius, seconds per turn, direction, items)
-    ("WEB", AMBER, 198, 140, 1, ["TypeScript", "JavaScript", "React", "Next.js",
+    ("WEB", AMBER, 226, 170, 1, ["TypeScript", "JavaScript", "React", "Next.js",
                                  "Astro", "Tailwind", "Node.js", "Laravel"]),
-    ("ML · DATA", ICE, 132, 100, -1, ["Python", "TensorFlow", "PyTorch",
-                                      "scikit-learn", "pandas"]),
-    ("TOOLS", VIOLET, 66, 70, 1, ["Git", "Playwright", "Figma", "MySQL"]),
+    ("QA · AUTOMATION", MINT, 170, 130, -1, ["WebdriverIO", "Selenium", "Appium", "Playwright",
+                                             "Cucumber", "Allure", "BrowserStack", "LambdaTest"]),
+    ("ML · DATA", ICE, 114, 100, 1, ["Python", "TensorFlow", "PyTorch",
+                                     "scikit-learn", "pandas"]),
+    ("TOOLS", VIOLET, 58, 70, -1, ["Git", "Figma", "MySQL"]),
 ]
 SECTIONS = [("catalogue", "01", "CATALOGUE", "things I built"),
             ("orbit", "02", "ORBIT", "what I work with"),
@@ -340,7 +342,7 @@ def cards():
 
 # ── orbit map ──────────────────────────────────────────────────────────────
 def orbit():
-    W, H, cx, cy = 880, 470, 440, 235
+    W, H, cx, cy = 880, 520, 440, 260
     b = [f'<defs><clipPath id="c"><rect width="{W}" height="{H}" rx="16"/></clipPath>'
          f'<radialGradient id="bg" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#140d05"/>'
          f'<stop offset=".5" stop-color="#08090e"/><stop offset="1" stop-color="{BG}"/></radialGradient>'
@@ -367,9 +369,9 @@ def orbit():
         b.append(text(34, 56 + k * 58, f"{n:02d}", 26, INK, SANS, 800))
         b.append(text(34, 73 + k * 58, lab, 8.5, DIM, ls=2.4))
     for k, (lab, col, r, dur, direction, items) in enumerate(ORBITS):
-        y = H - 82 + k * 22
-        b.append(f'<circle cx="{W - 150}" cy="{y - 4}" r="4" fill="none" stroke="{col}" stroke-width="1.6"/>')
-        b.append(text(W - 136, y, lab, 10, INK, ls=1.8))
+        y = H - 104 + k * 22
+        b.append(f'<circle cx="{W - 190}" cy="{y - 4}" r="4" fill="none" stroke="{col}" stroke-width="1.6"/>')
+        b.append(text(W - 176, y, lab, 10, INK, ls=1.4))
         b.append(text(W - 34, y, f"{len(items):02d}", 10, DIM, anchor="end"))
     b.append(f'</g><rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="16" fill="none" stroke="{LINE}"/>')
     desc = "; ".join(f"{lab}: {', '.join(items)}" for lab, _, _, _, _, items in ORBITS)
