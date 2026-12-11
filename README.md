@@ -22,7 +22,7 @@ I'm Pierce, a student at BINUS University who likes software you can poke at: a 
 
 <img src="assets/sec-orbit.svg" width="100%" alt="02 — Orbit: what I work with" />
 
-<img src="assets/orbit.svg" width="100%" alt="Web: TypeScript, JavaScript, React, Next.js, Astro, Tailwind, Node.js, Laravel. ML and data: Python, TensorFlow, PyTorch, scikit-learn, pandas. Tools: Git, Playwright, Figma, MySQL." />
+<img src="assets/orbit.svg" width="100%" alt="Web: TypeScript, JavaScript, React, Next.js, Astro, Tailwind, Node.js, Laravel. ML and data: Python, TensorFlow, PyTorch, scikit-learn, pandas. QA and automation: WebdriverIO, Selenium, Appium, Playwright, Cucumber, Allure, BrowserStack, LambdaTest. Tools: Git, Figma, MySQL." />
 
 <img src="assets/sec-telemetry.svg" width="100%" alt="03 — Telemetry: pulled from the GitHub API" />
 
